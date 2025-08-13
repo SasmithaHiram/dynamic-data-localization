@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/product?createDatabaseIfNotExist=true
+    username: root
+    password: 1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+api:
+  translate:
+    url: https://api.scraper.tech/translate.php
+    key: 19bcdbba565fa6cb9c2a60b42439d8a0
